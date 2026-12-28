@@ -67,8 +67,8 @@ Note that it's also possible to use NGINX to expose the dataProvider to the inte
 ```nginx
 stream {
         server {
-                listen 3000; # Porta que será exposta
-                proxy_pass 127.0.0.1:2108; # Endereço local do serviço
+                listen 3000; # exposed port
+                proxy_pass 127.0.0.1:2108; # local service address
         }
 }
 ```
